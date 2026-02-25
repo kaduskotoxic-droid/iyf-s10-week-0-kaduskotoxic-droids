@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ethan
+# 👋 Hi, I'm Ethen Mutiso
 
 Welcome to my GitHub profile!
 
@@ -45,5 +45,6 @@ Building my own mini voice assistant like Siri using Android Studio.
 I love solving tech problems and learning new programming skills every day 🚀
 
 ---
+
 
 ⭐️ From [Ethan](https://github.com/kaduskotoxic-droid)
